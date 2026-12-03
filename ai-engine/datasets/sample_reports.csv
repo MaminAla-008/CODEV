@@ -1,0 +1,8 @@
+
+damage_type,people_affected,urgent_needs,road_blocked,priority
+flood,5,1,1,high
+wind_damage,2,0,0,low
+landslide,8,1,1,high
+flood,3,1,0,medium
+road_damage,1,0,1,medium
+wind_damage,6,1,0,high

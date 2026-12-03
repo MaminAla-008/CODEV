@@ -1,9 +1,18 @@
+# Node.js
 node_modules/
 dist/
 *.log
+
+# Environment variables
 .env
 .env.*
 !.env.example
+
+# Python
 __pycache__/
+*.py[cod]
 .venv/
 venv/
+
+# AI Engine generated results
+ai-engine/predictions/results.json
